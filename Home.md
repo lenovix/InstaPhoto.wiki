@@ -1,5 +1,3 @@
-# InstaPhoto v0.2-alpha
-
 ![InstaPhoto](https://github.com/lenovix/InstaPhoto/blob/master/img/logo.PNG)
 
 ### English Language
